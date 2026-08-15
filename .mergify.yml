@@ -1,0 +1,7 @@
+pull_request_rules:
+  - name: BB current CODEOWNERS rename boundary merge
+    conditions:
+      - title = BB CODEOWNERS pure rename current canary
+    actions:
+      merge:
+        method: merge
